@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi I'm Anand Gautam! 👋
 
 <!--
 **anandgautam1610/anandgautam1610** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## Branch - CSE AI&ML
+## Year - 1st year(2025-2029)
+## Goal - At this moment , I'm trying to masters Data Structures and algorithm and further wants to contribute in scalable healthcare solutions.
