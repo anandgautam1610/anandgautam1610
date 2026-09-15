@@ -15,5 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ## Branch - CSE AI&ML
-## Year - 1st year(2025-2029)
+## Year - 2nd year(2025-2029)
 ## Goal - At this moment , I'm trying to masters Data Structures and algorithm and further wants to contribute in scalable healthcare solutions.
